@@ -1,0 +1,2 @@
+Created new branch topractice solving conflicts manually
+branch1
