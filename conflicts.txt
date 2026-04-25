@@ -1,2 +1,4 @@
 Created new branch topractice solving conflicts manually
 branch1
+created a second branch and added text 2 to it
+
